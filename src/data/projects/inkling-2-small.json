@@ -1,0 +1,46 @@
+{
+  "name": "Inkling 2 Small",
+  "repo": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+  "category": "models-weights",
+  "collections": [
+    "daybreak"
+  ],
+  "type": "model",
+  "tagline": "Thinking Machines' 594B/17B MoE reads spreadsheets and scans, Apache-declared, with no LICENSE file yet",
+  "description": "Thinking Machines Lab's first open-weight release, published November 12, 2026 after a week as closed weights on its Tinker platform: a sparse MoE with 594B total and 17B active parameters, a 292M vision encoder, native NVFP4 and up to 1M tokens of context. The lab emphasizes agentic coding, OCR and chart reading, finance and spreadsheet reasoning, calibrated forecasting, and ease of fine-tuning.",
+  "why": "Low active parameters make it unusually cheap to serve for its size, and its strengths (spreadsheets, scanned documents, charts) are exactly the office work small businesses want automated. The license is declared Apache-2.0 in the tag and announcement, but the repo holds no LICENSE file, so it joins the declared-but-fileless group under our existing precedent.",
+  "useCases": [
+    "Reading scanned invoices, plans and forms into structured data",
+    "Spreadsheet and estimate reasoning for finance and operations teams",
+    "A fine-tuning base for domain assistants"
+  ],
+  "audience": "Teams with a serious GPU budget who want an office-work model they can own and fine-tune",
+  "setup": {
+    "difficulty": "advanced",
+    "requirements": "At least ~500 GB of VRAM (for example 2x B300 or 4x H200); NVFP4-native weights"
+  },
+  "license": {
+    "code": "Apache-2.0 (declared; see notes)",
+    "weights": "Apache-2.0 (declared; see notes)",
+    "verdict": "open",
+    "notes": "Checked 2026-12-07. The thinkingmachines/Inkling-2-Small HF repo carries the apache-2.0 tag and the announcement says Apache 2.0, but the file listing contains no LICENSE file and the card has no license text; there is no first-party code repo. Verdict open on the declared-but-fileless precedent (Nanbeige4.2-3B, MiMo-V2.6); downgrade if a LICENSE file appears with riders or never appears."
+  },
+  "tally": {
+    "stars": "~1.7k HF likes and ~143k downloads last month; no GitHub repo",
+    "lastActivity": "Weights released November 12, 2026; HF repo last modified November 20",
+    "status": "early",
+    "checked": "2026-12-07"
+  },
+  "links": {
+    "site": "https://thinkingmachines.ai/news/inkling-2-small/"
+  },
+  "limitations": "Hardware floor is high despite the 'Small' name; license is declared rather than filed; capability claims are vendor-reported.",
+  "related": [
+    "Nanbeige4.2-3B",
+    "Fara 1.5",
+    "DeepSeek-V4.1-Flash"
+  ],
+  "take": "A model aimed squarely at the boring work that actually pays, under a license we'd like to see written down.",
+  "added": "2026-12-12",
+  "featured": false
+}

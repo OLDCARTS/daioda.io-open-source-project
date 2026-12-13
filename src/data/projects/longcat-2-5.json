@@ -1,0 +1,47 @@
+{
+  "name": "LongCat-2.5",
+  "repo": "https://huggingface.co/meituan-longcat/LongCat-2.5",
+  "category": "models-weights",
+  "collections": [
+    "daybreak",
+    "deep-water"
+  ],
+  "type": "model",
+  "tagline": "Meituan's 1.6T multimodal MoE ships with a real MIT LICENSE file and no riders at all",
+  "description": "Meituan's LongCat team released LongCat-2.5 weights on November 9, 2026: a sparse Mixture-of-Experts of roughly 1.6T total parameters (the HF metadata reads 1.8T, a gap Meituan has not reconciled) with about 48B active per token, natively multimodal through visual tokens. Meituan pitches it at visual and agentic coding: reading screenshots, charts and 3D scenes and writing the code behind them, reporting 88.4 on Terminal-Bench 2.1 and 64.6 on DeepSWE. Inference runs through upstream SGLang; there is no separate first-party code repo.",
+  "why": "In a month when Mistral, Moonshot and Tencent all wrapped their flagships in model-as-a-service riders, Meituan shipped a frontier-scale model under the plain MIT text with a standalone LICENSE file in the weights repo. That is the bar this catalog exists to celebrate.",
+  "useCases": [
+    "Agents that read screenshots, charts or site photos and write code or reports from them",
+    "A permissive base for distillation into smaller, servable models",
+    "Benchmarking open multimodal agents against closed APIs"
+  ],
+  "audience": "Labs and well-resourced teams with multi-node GPU clusters, and anyone distilling smaller models",
+  "setup": {
+    "difficulty": "advanced",
+    "requirements": "Roughly 1.8 to 3.2 TB of weights depending on precision; multi-node serving via SGLang; deployment guidance targets Chinese accelerators"
+  },
+  "license": {
+    "code": "MIT (config and tokenizer files in the HF repo)",
+    "weights": "MIT",
+    "verdict": "open",
+    "notes": "Checked 2026-12-07. The meituan-longcat/LongCat-2.5 HF repo has a standalone LICENSE file, standard MIT text, about 1.1 KB, 'Copyright (c) 2026 Meituan', no added clauses; HF tag mit. No first-party code repo exists; the repo's config and tokenizer files sit under the same LICENSE. Parameter count differs between the announcement (1.6T) and HF metadata (1.8T); context length for the final release is not clearly stated (the 2.5-Preview was reported at 1M)."
+  },
+  "tally": {
+    "stars": "~277 HF likes and ~1.6k downloads last month; no GitHub repo",
+    "lastActivity": "Announced ~November 2, 2026; weights November 9; HF repo last modified November 10",
+    "status": "early",
+    "checked": "2026-12-07"
+  },
+  "links": {
+    "site": "https://huggingface.co/meituan-longcat/LongCat-2.5"
+  },
+  "limitations": "Far too large for most teams to self-host; benchmark figures are vendor-reported; parameter count and context length are not consistently documented.",
+  "related": [
+    "DeepSeek-V4.1-Flash",
+    "MiMo-V2.6",
+    "Beam 1.0"
+  ],
+  "take": "The quiet counterexample of the month: a trillion-plus-parameter flagship with nothing in the license but the license.",
+  "added": "2026-12-12",
+  "featured": true
+}
